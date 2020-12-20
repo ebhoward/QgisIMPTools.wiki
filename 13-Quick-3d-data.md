@@ -16,9 +16,9 @@ INPUT: Road casing  | INPUT  | [vector:line] | Road casings
 INPUT2: Plot line  | INPUT2 | [vector:line] | Plot lines
 INPUT3: Road node | INPUT3  | [vector:point] | Road nodes
 INPUT4: Road segment | INPUT4  | [vector:line] | Road segments
-INPUT5: Layer with platform elevation
-INPUT6: Digital Elevation Model
-Slope factor 1: 
+INPUT5: Layer with platform elevation | INPUT5  | [vector:polygon] | Platformx
+INPUT6: Digital elevation model | INPUT6  | [raster] | Digital elevation model
+Slope factor 1: | SLOPEFACTOR | [number] | Gradient of the slope from road casing to platform boundary
 
 
 Outputs
