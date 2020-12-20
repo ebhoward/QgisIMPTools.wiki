@@ -24,9 +24,9 @@ Parameters
 
 Label | Name | Type | Description
 --- | --- | --- | ---
-INPUT: Segmentz  | INPUT2  | [vector:line] | Road segments (center lines) with z values
-INPUT2: Nodez  | INPUT3  | [vector:point] | Road nodes with z values
-INPUT3: Platformx | INPUT  | [vector:polygon]  | Platform polygons extended to road center line  
+INPUT: Segmentz  | INPUT  | [vector:line] | Road segments (center lines) with z values
+INPUT2: Nodez  | INPUT2  | [vector:point] | Road nodes with z values
+INPUT3: Platformx | INPUT3  | [vector:polygon]  | Platform polygons extended to road center line  
 Road segments not steeper than 1: | GRADLIM | [number] | Segments steeper than the input value will be adjusted
 Ratio of perimeter to access ramp length  | RATIO  | [number] | A number for calculating the access ramp length relative to the perimeter length of the platform polygon
 Gradient of internal access ramp 1 in  | GRAD  | [number] | Gradient of the internal access ramp
