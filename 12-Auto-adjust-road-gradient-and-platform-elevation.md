@@ -4,7 +4,7 @@ Auto adjust road gradient to satisfy input gradient limit and auto adjust platfo
 All road segment gradients are automatically adjusted to be not steeper than the input value.  Z values of segment endpoints and intermediate vertices are adjusted in the output layer. Z values of nodes around adjusted segments are also adjusted in the output layer. 
 
 
-The input Segmentz map layer must have a grad field.
+The input Segmentz and Nodez map layer must have z values and the Segmentz map layer must have a grad field.
 
 
 The algorithm works by adjusting the steepest segment down to the input steepness value. Connected segments are then adjusted. Following that, the algorithm adjusts the next steepest unconnected segment. If there are still steep segments after the algorithm have passed through all segments, the process is repeated. A maximum of three iterations has been coded in the algorithm.
