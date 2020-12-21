@@ -1,6 +1,6 @@
 Create road, platform and slope polygons with z data for quick 3D visualization 
 
-The Digital Elevation Model will be clipped to the surrounding area.
+The Digital elevation model will be clipped to the surrounding area.
 
 The input road node and segment layers must have z values.
 

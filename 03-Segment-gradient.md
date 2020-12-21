@@ -1,6 +1,6 @@
 Calculate road segment gradients.
 
-Z values from the Digital Elevation Model are inserted into the output road segment endpoints and nodes.  
+Z values from the digital elevation model are inserted into the output road segment endpoints and nodes.  
 
 Z values for intermediate vertices in each segments are interpolated from the endpoints by distance along the segment. 
 
@@ -18,7 +18,7 @@ Label | Name | Type | Description
 --- | --- | --- | ---
 INPUT: Segment | INPUT  | [vector:line]  | Road segments  
 INPUT2: Node  | INPUT2  | [vector:point] | Road nodes
-INPUT3: Digital Elevation Model  | INPUT3  | [raster] | Digital Elevation Model
+INPUT3: Digital elevation model  | INPUT3  | [raster] | Digital elevation model
 Highlight segments steeper than 1: | GRADLIM | [number] | Segments steeper than the input value will be highlighted in the output
 Turn off other layers | VISOFF | [boolean] | Tick to turn off display of other layers
 
