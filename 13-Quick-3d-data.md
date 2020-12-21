@@ -13,7 +13,7 @@ Parameters
 Label | Name | Type | Description
 --- | --- | --- | ---
 INPUT: Road casing  | INPUT  | [vector:line] | Road casings
-INPUT2: Plot line  | INPUT2 | [vector:line] | Plot lines
+INPUT2: Platform line  | INPUT2 | [vector:line] | Platform lines
 INPUT3: Road node | INPUT3  | [vector:point] | Road nodes
 INPUT4: Road segment | INPUT4  | [vector:line] | Road segments
 INPUT5: Layer with platform elevation | INPUT5  | [vector:polygon] | Platformx
