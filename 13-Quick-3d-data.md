@@ -4,6 +4,9 @@ The Digital elevation model will be clipped to the surrounding area.
 
 The input road node and segment layers must have z values.
 
+Special notes:
+- For cul-de-sacs, nodes must be moved away from casing line, inside road polygon
+
 
 ***
 
