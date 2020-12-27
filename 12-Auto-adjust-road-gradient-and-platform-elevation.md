@@ -7,7 +7,7 @@ All road segment gradients are automatically adjusted to be not steeper than the
 The input Segmentz and Nodez map layer must have z values and the Segmentz map layer must have a grad field.
 
 
-The algorithm works by adjusting the steepest segment down to the input steepness value. Connected segments are then adjusted. Following that, the algorithm adjusts the next steepest unconnected segment. If there are still steep segments after the algorithm have passed through all segments, the process is repeated. A maximum of three iterations has been coded in the algorithm.
+The algorithm works by adjusting the steepest segment down to the input steepness value. Connected segments are then adjusted. Following that, the algorithm adjusts the next steepest unconnected segment. If there are still steep segments after the algorithm have passed through all segments, the process is repeated. A maximum of nine iterations has been coded in the algorithm.
 
 
 Platform elevations are automatically adjusted where necessary to enable access from at least one surrounding road. 
